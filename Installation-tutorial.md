@@ -44,7 +44,7 @@ https://wiki.archlinux.org/title/MariaDB
 sudo dnf install mariadb mariadb-server
 ```
 
-### Installing on Debian & Ubuntu
+### Installing on Debian/Ubuntu
 ```
 sudo apt install mariadb-client mariadb-server
 ```
@@ -65,7 +65,20 @@ mariadb-install-db --user=mysql --basedir=/usr --datadir=/var/lib/mysql
 
 ## ncurses Library
 
-### Installing on ......
+### Installing on Fedora
+```
+sudo yum install ncurses-devel
+```
+
+### Installing on Debian/Ubuntu/Linux Mint
+```
+sudo apt-get install libncurses5-dev libncursesw5-dev
+```
+
+### Installing on Arch Linux/Manjaro
+```
+sudo pacman -S ncurses
+```
 
 ## Compiling
 ```
