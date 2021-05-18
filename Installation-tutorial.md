@@ -36,6 +36,9 @@ make HAVE_X11=no HAVE_GLUT=no prefix=/usr/local install
 
 ### MariaDB
 
+
+https://wiki.archlinux.org/title/MariaDB
+
 ### ncurses Library
 
 ### Compiling
