@@ -80,8 +80,9 @@ sudo apt-get install libncurses5-dev libncursesw5-dev
 sudo pacman -S ncurses
 ```
 
-## Compiling
+## Installing and compiling
+When you are done setting up the dependencies just download the repo, in the terminal navigate to the folder where it has been downloaded and then enter the following command
 ```
 sudo make install
 ``` 
-in the directory of the downloaded repo
+**And there you have it! Enjoy using our little library app!**
