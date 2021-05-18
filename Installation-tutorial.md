@@ -56,7 +56,7 @@ sudo apt install mariadb-server
 
 ### Installing on Arch Linux/Manjaro
 ```
-sudo pacman -S mariadb
+sudo pacman -Sy mariadb
 ```
 after which
 ```
@@ -77,7 +77,7 @@ sudo apt-get install libncurses5-dev libncursesw5-dev
 
 ### Installing on Arch Linux/Manjaro
 ```
-sudo pacman -S ncurses
+sudo pacman -Sy ncurses
 ```
 
 ## Installing and compiling
