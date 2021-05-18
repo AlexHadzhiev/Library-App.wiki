@@ -1,5 +1,5 @@
 # Installing the components and then compiling!
-### Make sure to have C11(ISO/IEC 9899:2011) installed on your system! 
+### Make sure to have C11(ISO/IEC 9899:2011) and GCC version 9.3.0 or newer installed on your system! 
 ## MuPDF
 ### How to download:
 The latest development source is available directly from the git repository:
