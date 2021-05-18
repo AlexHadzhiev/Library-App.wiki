@@ -54,7 +54,7 @@ sudo apt install mariadb-client mariadb-server
 sudo apt install mariadb-server
 ```
 
-### Installing on Archlinux/Manjaro
+### Installing on Arch Linux/Manjaro
 ```
 sudo pacman -S mariadb
 ```
