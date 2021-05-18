@@ -35,18 +35,33 @@ make HAVE_X11=no HAVE_GLUT=no prefix=/usr/local install
 
 
 ## MariaDB
+Make sure to install the MariaDB service from your terminal via the commands listed below, after which you can look over at this wiki for detailed setup info!
 
 https://wiki.archlinux.org/title/MariaDB
 
 ### Installing on Fedora
+```
+sudo dnf install mariadb mariadb-server
+```
 
-### Installing on Debian
-
-### Installing on Ubuntu
-
-### Installing on Archlinux/Manjaro
+### Installing on Debian & Ubuntu
+```
+sudo apt install mariadb-client mariadb-server
+```
 
 ### Installing on Linux Mint
+```
+sudo apt install mariadb-server
+```
+after which
+```
+mariadb-install-db --user=mysql --basedir=/usr --datadir=/var/lib/mysql
+```
+
+### Installing on Archlinux/Manjaro
+```
+sudo pacman -S mariadb
+```
 
 ## ncurses Library
 
