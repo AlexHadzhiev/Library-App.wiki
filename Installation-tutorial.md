@@ -53,14 +53,14 @@ sudo apt install mariadb-client mariadb-server
 ```
 sudo apt install mariadb-server
 ```
-after which
-```
-mariadb-install-db --user=mysql --basedir=/usr --datadir=/var/lib/mysql
-```
 
 ### Installing on Archlinux/Manjaro
 ```
 sudo pacman -S mariadb
+```
+after which
+```
+mariadb-install-db --user=mysql --basedir=/usr --datadir=/var/lib/mysql
 ```
 
 ## ncurses Library
