@@ -34,12 +34,24 @@ make HAVE_X11=no HAVE_GLUT=no prefix=/usr/local install
 ```
 
 
-### MariaDB
-
+## MariaDB
 
 https://wiki.archlinux.org/title/MariaDB
 
-### ncurses Library
+### Installing on Fedora
 
-### Compiling
-make install
+### Installing on Debian
+
+### Installing on Ubuntu
+
+### Installing on Archlinux/Manjaro
+
+## ncurses Library
+
+### Install
+
+## Compiling
+```
+sudo make install
+``` 
+in the directory of the downloaded repo
