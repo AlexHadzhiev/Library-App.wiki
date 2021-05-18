@@ -46,9 +46,11 @@ https://wiki.archlinux.org/title/MariaDB
 
 ### Installing on Archlinux/Manjaro
 
+### Installing on Linux Mint
+
 ## ncurses Library
 
-### Install
+### Installing on ......
 
 ## Compiling
 ```
